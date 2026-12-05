@@ -1,0 +1,12 @@
+build/
+esp/
+models/
+*.o
+*.efi
+*.EFI
+*.efim
+*.EFIM
+*.gguf
+__pycache__/
+*.pyc
+NvVars
